@@ -1,16 +1,49 @@
-# React + Vite
+# 📦 Produtos Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) 
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white) 
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend em **React** para gerenciamento de **produtos**, construído com **Vite**, **TailwindCSS** e consumo de API via **Axios**.  
+Este projeto foi desenvolvido para ser consumido junto com a [API de Produtos](https://github.com/miltonjss/produtos-api) publicada separadamente.
 
-Currently, two official plugins are available:
+## 📌 Pré-requisitos
+- Node.js 18+  
+- npm ou yarn instalado  
+- API de Produtos rodando localmente ou em servidor remoto  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Como rodar
+1. **Clonar repositório**
+   ```
+   git clone https://github.com/miltonjss/produtos-front.git
+   ```
 
-## React Compiler
+2. **Instalar dependências**
+ ```
+git clone https://github.com/miltonjss/produtos-front.git
+   ```
+3. **Configurar a URL da API**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+No arquivo App.jsx e nos componentes Update.jsx | Delete.jsx | Add.jsx
+altere a variável **`const baseUrl`** para apontar para a url da API
 
-## Expanding the ESLint configuration
+4. **Rodar o projeto**
+ ```
+npm run dev
+ ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Funcionalidades
+
+- Adicionar produtos
+- Listar produtos
+- Atualizar produtos
+- Apagar produtos
+
+## Tecnologias utilizadas
+
+- React + vite
+- TailwindCSS
+- Axios
+
+## Observações
+
+O frontend depende da [Api de produtos](https://github.com/miltonjss/produtos-api), certifique-se de que a API esteja rodando antes de iniciar o frontend
