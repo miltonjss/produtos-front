@@ -19,7 +19,7 @@ Este projeto foi desenvolvido para ser consumido junto com a [API de Produtos](h
 
 2. **Instalar dependências**
  ```
-git clone https://github.com/miltonjss/produtos-front.git
+npm install
    ```
 3. **Configurar a URL da API**
 
